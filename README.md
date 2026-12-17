@@ -20,7 +20,7 @@ An elegant and modern "dark luxury" web application for high-end sneaker auction
 * **Database:** PostgreSQL
 * **Build:** Maven
 
-* ### 📸 Screenshots
+### 📸 Screenshots
 
 Here are some glimpses of the application's interface.
 
